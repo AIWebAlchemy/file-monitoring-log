@@ -1,0 +1,7 @@
+2026-01-28 18:13:20,330 | FILE_CREATED | monitored_folder\test.txt
+2026-01-28 18:13:28,772 | FILE_MODIFIED | monitored_folder\test.txt
+2026-01-28 18:13:28,772 | FILE_MODIFIED | monitored_folder\test.txt
+2026-01-28 18:13:54,335 | file_MOVED | monitored_folder\test.txt -> monitored_folder\testretake.txt
+2026-01-28 18:13:55,083 | FILE_MODIFIED | monitored_folder\testretake.txt
+2026-01-28 18:13:55,083 | FILE_MODIFIED | monitored_folder\testretake.txt
+2026-01-28 18:14:03,159 | FILE_DELETED | monitored_folder\testretake.txt
